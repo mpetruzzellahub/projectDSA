@@ -1,0 +1,49 @@
+# Escludi ambiente virtuale
+
+.ibmvenv/
+
+# Bytecode Python
+
+**pycache**/
+*.py[cod]
+*.$py.class
+
+# Log, cache e file temporanei
+
+*.log
+*.tmp
+*.swp
+
+# Dati di runtime
+
+*.pid
+
+# Cartelle cache note
+
+.cache/
+.ipynb_checkpoints/
+
+# File di build
+
+build/
+dist/
+*.egg-info/
+
+# Config locali vari
+
+.env
+.env.*
+.vscode/
+.idea/
+
+# Dataset o file di grandi dimensioni
+
+*.bin
+*.ckpt
+*.pt
+*.h5
+
+# Output modello o embedding
+
+faiss.index
+embeddings.npy
